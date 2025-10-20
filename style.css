@@ -1,0 +1,351 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.main {
+    background-color: #121212;
+    color: #ffffff;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+}
+
+p {
+    color: rgb(165, 165, 165);
+}
+
+.sidebar {
+    height: 100vh;
+    width: 12rem;
+    padding: 1.5rem;
+    border-right: 0.15px solid gray;
+    flex-shrink: 0;
+}
+
+.name {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 1rem;
+}
+
+.name i {
+    font-size: 1.5rem;
+    padding: 0.5rem;
+}
+
+.name i:hover {
+    background-color: rgba(66, 66, 66, 0.274);
+    border-radius: 50%;
+    cursor: pointer;
+    outline: 1px solid rgba(114, 114, 114, 0.274);
+}
+
+.name img {
+    font-size: 1.5rem;
+    padding: 0.5rem;
+}
+
+.bar-options {
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 0.15px solid gray;
+}
+
+.bar-options h3 {
+    padding: 0.75rem 0 0.75rem 1rem;
+}
+
+.bar-options h3:hover {
+    outline: 2px solid rgba(114, 114, 114, 0.274);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.sign-in {
+    display: flex;
+    flex-direction: column;
+}
+
+.sign-in button {
+    background-color: #1e1e1e;
+    color: rgb(214, 214, 214);
+    border: none;
+    padding: 0.65rem 0 0.65rem 0;
+    margin: 1rem 0 0.5rem 0;
+    border-radius: 1.5rem;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: rgba(124, 124, 124, 0.274);
+    cursor: pointer;
+    outline: 2px solid rgba(158, 158, 158, 0.274);
+}
+
+.sign-in p {
+    font-size: 0.805rem;
+    line-height: 1rem;
+    color: gray;
+}
+
+.main-content {
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.header {
+    margin: 1.25rem 0 1.25rem 2rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.options {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-right: 1rem;
+}
+
+.options:hover {
+    cursor: pointer;
+}
+
+.options h4 {
+    margin: 0 1.5rem 0 1rem;
+}
+
+.options button {
+    background-color: #1e1e1e;
+    color: rgb(214, 214, 214);
+    border: none;
+    padding: 0.25rem 1rem 0.25rem 1rem;
+    margin: 1rem 0 0.5rem 0;
+    border-radius: 1.5rem;
+    font-weight: bold;
+}
+
+.search {
+    display: flex;
+}
+
+.search i {
+    font-size: 1.5rem;
+    display: flex;
+    padding: 0 0.5rem 0.75rem 0;
+}
+
+.search input {
+    padding: 0.25rem 0 0.25rem 1rem;
+    width: 20rem;
+    border-radius: 5px;
+    border: none;
+    background-color: #ffffffb3;
+    outline: 2px solid #ffffff;
+    opacity: 0.85;
+    height: 1.25rem;
+}
+
+.card-container {
+    margin: 3.5rem 1.75rem 1.75rem 1.75rem;
+}
+
+.scroll {
+    overflow-x: scroll;
+}
+
+.cards-title {
+    padding-bottom: 1.75rem;
+}
+
+.trending-songs {
+    display: flex;
+}
+
+.card {
+    display: inline-block;
+    margin: 0.05rem 0.75rem 1.25rem 0.75rem;
+    padding: 0.75rem;
+    border-radius: 10px;
+}
+
+.card:hover {
+    text-decoration: underline;
+    outline:1px solid #ffffff74;
+    box-shadow: 2px 2px 5px #ffffff74;
+    cursor: pointer;
+}
+
+.card img {
+    width: 10rem;
+    height: 10rem;
+    margin-bottom: 0.5rem;
+    border-radius: 7px;
+}
+
+.indias-biggest-hits {
+    display: flex;
+}
+
+.popular-artists {
+    display: flex;
+    justify-content: center;
+}
+
+.artists-card img{
+    width: 8.75rem;
+    height: 8.75rem;
+    margin-right: -2.75rem;
+    border-radius: 50%;
+}
+
+.artists-card:hover {
+    cursor: pointer;
+}
+
+.popular-albums-and-singles {
+    display: flex;
+}
+
+.footer {
+    height: 20rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.line {
+    width: 90%;
+    height: 30%;
+    border-top: 0.15px solid gray;
+}
+
+/* Progress Bar */
+.progress-container {
+    position: fixed;
+    bottom: 4rem;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: rgb(216, 216, 216);
+    cursor: pointer;
+    z-index: 998;
+}
+
+.progress {
+    background: gray;
+    height: 100%;
+    width: 0%;
+}
+
+/* Music Player Bar */
+.music-player {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 4rem;
+    background-color: #121212;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1rem;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.4);
+    z-index: 999;
+}
+
+/* Left side: Image */
+.player-left {
+  flex: 0 0 140px;
+  aspect-ratio: 1 / 1;
+  width: 160px;
+  height: 160px;
+  /* margin: 10px 10px 10px 0; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.player-left img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/* Right side: Song Info + Controls */
+.player-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.song-info {
+  text-align: left;
+}
+
+.song-info h2 {
+  margin-top: 0.75rem;
+  font-size: 20px;
+}
+
+.song-info h3 {
+  margin: 5px 0 10px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+.controls {
+    flex: 0.5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.controls button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    margin: 0 0.5rem;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.controls button:hover {
+    color: gray;
+}
+
+#play {
+    font-size: 1.5rem;
+}
+
+.volume {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-right: 2rem;
+}
+
+.volume button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    margin-right: 0.5rem;
+    cursor: pointer;
+}
+
+.volume button:hover {
+    color: gray;
+}
+
+#volume-slider {
+    width: 80px;
+    height: 3px;
+    accent-color: gray;
+}
